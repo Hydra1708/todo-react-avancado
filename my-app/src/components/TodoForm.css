@@ -1,0 +1,18 @@
+.formulario {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.botaoSubmit {
+    color: white;
+    background-color: #2b69db;
+    margin: 1rem;
+    border-radius: 0.25rem;
+}
+
+.itens{
+    display: flex;
+    justify-content: center;
+    padding-right: 5%;
+}
